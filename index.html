@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WELCOME</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100dvh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:#020617;
+}
+
+/* Animated Glow Background */
+.bg{
+position:absolute;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 20%, #00ffff30, transparent 30%),
+radial-gradient(circle at 80% 80%, #00aaff30, transparent 30%),
+radial-gradient(circle at 50% 50%, #00ffff15, transparent 40%);
+animation:bgmove 8s infinite alternate;
+}
+
+@keyframes bgmove{
+from{transform:scale(1);}
+to{transform:scale(1.15);}
+}
+
+.card{
+position:relative;
+width:min(92vw,900px);
+padding:40px;
+text-align:center;
+border-radius:30px;
+background:rgba(0,15,30,.6);
+backdrop-filter:blur(20px);
+border:2px solid #00eaff;
+box-shadow:
+0 0 20px #00eaff,
+0 0 50px #00eaff,
+inset 0 0 20px #00eaff33;
+}
+
+.welcome{
+font-size:clamp(45px,9vw,90px);
+font-weight:900;
+letter-spacing:10px;
+color:#00ffff;
+text-shadow:
+0 0 10px #00ffff,
+0 0 30px #00ffff,
+0 0 60px #00ffff,
+0 0 120px #00ffff;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{transform:scale(1);}
+to{transform:scale(1.03);}
+}
+
+/* NEW LOGO STYLE */
+.logo{
+margin-top:15px;
+font-size:clamp(22px,4vw,40px);
+font-weight:bold;
+color:#00ffff;
+letter-spacing:5px;
+text-shadow:
+0 0 10px #00ffff,
+0 0 25px #00ffff,
+0 0 50px #00ffff,
+0 0 80px #00ffff;
+animation:logoGlow 2s infinite alternate;
+}
+
+@keyframes logoGlow{
+from{
+transform:scale(1);
+}
+to{
+transform:scale(1.08);
+}
+}
+
+.line{
+width:240px;
+height:5px;
+margin:20px auto;
+border-radius:50px;
+background:#00ffff;
+box-shadow:
+0 0 15px #00ffff,
+0 0 40px #00ffff;
+}
+
+.info-box{
+margin-top:25px;
+padding:20px;
+border-radius:20px;
+background:rgba(0,255,255,.05);
+border:1px solid rgba(0,255,255,.3);
+}
+
+.info{
+font-size:clamp(22px,3vw,35px);
+margin:15px 0;
+font-weight:bold;
+color:#7df9ff;
+letter-spacing:3px;
+text-shadow:0 0 15px #00ffff;
+}
+
+.footer{
+margin-top:25px;
+font-size:clamp(15px,2vw,22px);
+color:#00ffff;
+letter-spacing:6px;
+text-shadow:0 0 20px #00ffff;
+}
+
+.corner{
+position:absolute;
+width:40px;
+height:40px;
+border:3px solid #00ffff;
+}
+
+.tl{
+top:15px;
+left:15px;
+border-right:none;
+border-bottom:none;
+}
+
+.tr{
+top:15px;
+right:15px;
+border-left:none;
+border-bottom:none;
+}
+
+.bl{
+bottom:15px;
+left:15px;
+border-right:none;
+border-top:none;
+}
+
+.br{
+bottom:15px;
+right:15px;
+border-left:none;
+border-top:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+
+<div class="corner tl"></div>
+<div class="corner tr"></div>
+<div class="corner bl"></div>
+<div class="corner br"></div>
+
+<div class="welcome">WELCOME</div>
+
+<!-- NEW LOGO -->
+<div class="logo">╭∩╮（︶︿︶）╭∩╮</div>
+
+<div class="line"></div>
+
+<div class="info-box">
+<div class="info">NAME : NAFIJ</div>
+<div class="info">FROM : GOPALGANJ</div>
+</div>
+
+<div class="footer">⚡ OFFICIAL PROFILE ⚡</div>
+
+</div>
+
+</body>
+</html>
